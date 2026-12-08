@@ -56,7 +56,7 @@
     "electron": "45.4.1",
     "electron-builder": "26.18.0",
     "i18next": "27.2.6",
-    "prettier": "3.10.1",
+    "prettier": "3.10.2",
     "sass": "1.108.2",
     "typescript": "7.0.2",
     "vite": "8.3.8",
